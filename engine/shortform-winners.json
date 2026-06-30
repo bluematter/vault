@@ -1,0 +1,16 @@
+[
+ {
+  "handle": "examplecreator",
+  "views": 380000,
+  "title": "I replaced my whole workflow with one prompt and it broke out",
+  "baseline": 11500,
+  "mult": 33.04
+ },
+ {
+  "handle": "biggerchannel",
+  "views": 1900000,
+  "title": "the contrarian take that blew up way past their baseline",
+  "baseline": 220000,
+  "mult": 8.64
+ }
+]

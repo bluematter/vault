@@ -1,0 +1,19 @@
+[
+ { "handle": "examplecreator", "views": 12000, "title": "my normal monday post about ai tools" },
+ { "handle": "examplecreator", "views": 9000,  "title": "another regular update video" },
+ { "handle": "examplecreator", "views": 15000, "title": "quick tip nobody asked for" },
+ { "handle": "examplecreator", "views": 11000, "title": "behind the scenes building" },
+ { "handle": "examplecreator", "views": 380000, "title": "I replaced my whole workflow with one prompt and it broke out" },
+ { "handle": "examplecreator", "views": 8000,  "title": "slow day, low effort clip" },
+
+ { "handle": "biggerchannel", "views": 220000, "title": "their typical solid video" },
+ { "handle": "biggerchannel", "views": 180000, "title": "another normal banger" },
+ { "handle": "biggerchannel", "views": 250000, "title": "standard performance for them" },
+ { "handle": "biggerchannel", "views": 195000, "title": "regular tuesday upload" },
+ { "handle": "biggerchannel", "views": 1900000, "title": "the contrarian take that blew up way past their baseline" },
+
+ { "handle": "microcreator", "views": 600, "title": "a 2x post but only 1200 views, gets floored out" },
+ { "handle": "microcreator", "views": 1200, "title": "small account, modest reach" },
+ { "handle": "microcreator", "views": 500, "title": "tiny clip" },
+ { "handle": "microcreator", "views": 800, "title": "another tiny clip" }
+]
