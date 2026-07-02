@@ -8,6 +8,7 @@ Built by Michael Aubry. I build [Wireflow](https://wireflow.ai) and share the pr
 
 | Folder | What it is | Unlock word |
 |--------|-----------|-------------|
+| [`loops/`](loops/) | How I run AI agents for days to ship features overnight, without burning a fortune in tokens. The loop setup plus the Fable-plans-Opus cost trick. | `ENGINE` |
 | [`engine/`](engine/) | My content research + editing system. The prompt that finds proven video angles, the script that detects which posts actually broke out, and the one-command vertical video editor. | `ENGINE` |
 | [`hooks/`](hooks/) | A library of short-form hook formats, reverse-engineered from creators who consistently travel. Steal the structures. | `HOOKS` |
 
